@@ -1,0 +1,11 @@
+**/.git
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.env
+**/node_modules
+**/.pytest_cache
+**/test_mcp.py
+*.md
+.gitignore
+.dockerignore
